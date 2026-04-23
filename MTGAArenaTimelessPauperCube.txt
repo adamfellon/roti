@@ -1,0 +1,362 @@
+# mainboard
+Faerie Guidemother
+Mardu Devotee
+Miner's Guidewing
+Novice Inspector
+Savannah Lions
+Steadfast Unicorn
+Thraben Inspector
+Wolf Cove Villager
+Ainok Bond-Kin
+Ancestral Blade
+April O'Neil, Kunoichi Trainee
+Aviary Mechanic
+Cathar Commando
+Flaming Fist Duskguard
+Fortress Kin-Guard
+Kor Skyfisher
+Leonin Sanctifier
+Leonin Skyhunter
+Raffine's Informant
+Raise the Alarm
+Seeker of the Way
+Silverbeak Griffin
+Spirited Companion
+Trained Arynx
+Ardenvale Tactician
+Daybreak Chimera
+Exosuit Savior
+Holy Cow
+Inspiring Overseer
+Leonardo, Big Brother
+Militia Bugler
+Search Party Captain
+Stockpiling Celebrant
+Summon: Choco/Mog
+Aerie Auxiliary
+Battle Screech
+Blessed Hippogriff
+Salt Road Packbeast
+Seraph of Dawn
+Triplicate Spirits
+Ephemerate
+Focus Fire
+Mana Tithe
+Patriar's Humiliation
+Ride's End
+Shelter
+Thraben Charm
+You Hear Something on Watch
+Borrowed Grace
+Scrollshift
+Recommission
+Dog Umbra
+Journey to Nowhere
+Petrify
+Planar Disruption
+Trapped in the Screen
+Eagles of the North
+Faerie Seer
+Harrier Strix
+Merfolk Secretkeeper
+Slither Blade
+Aether Swooper
+Merfolk Looter
+Moon-Circuit Hacker
+Ninja of the Deep Hours
+The Modern Age
+Zephyr Winder
+Aven Eternal
+Cloudkin Seer
+Frost Trickster
+Jhessian Thief
+Man-o'-War
+Mentor of Evos Isle
+Moonblade Shinobi
+Pestermite
+Serum Visionary
+Archaeomancer
+Mist Raven
+Murmuring Mystic
+Cryptic Serpent
+Mulldrifter
+Shipwreck Dowser
+Tolarian Terror
+Sword Coast Serpent
+Brainstorm
+Consider
+Peek
+Essence Scatter
+Geistwave
+Glorious Gale
+Impulse
+Mana Leak
+Memory Lapse
+Miscalculation
+Undersimplify
+Wild Rose Rebellion
+Exclude
+Refute
+Repulse
+Behold the Multiverse
+Glimmerburst
+Unfathomable Truths
+Hard Evidence
+Ponder
+Preordain
+Clear the Mind
+Deep Analysis
+Serpentine Curve
+Treasure Cruise
+Sewer-veillance Cam
+Cryogen Relic
+Cryoshatter
+Unable to Scream
+Witness Protection
+Blossombind
+Lórien Revealed
+Changeling Outcast
+Ecstatic Awakener
+Okiba Reckoner Raid
+Purple Pentapus
+Retrofitted Transmogrant
+Shambling Ghast
+Snarling Gorehound
+Accursed Marauder
+Basilica Screecher
+Black Mage's Rod
+Creeping Bloodsucker
+Gixian Infiltrator
+Guildsworn Prowler
+Mire Triton
+Mukotai Ambusher
+Plaguecrafter's Familiar
+Putrid Goblin
+Undead Butler
+Vermin Gorger
+Wreckage Wickerfolk
+Cadaver Imp
+Oroku Saki, Shredder Rising
+Phyrexian Rager
+Refurbished Familiar
+Vampire Spawn
+Bone Picker
+Falkenrath Noble
+Okiba-Gang Shinobi
+Pactdoll Terror
+Scurrilous Sentry
+Gray Merchant of Asphodel
+Gurmag Angler
+Vampire Sovereign
+Snuff Out
+Davriel's Withering
+Disfigure
+Tragic Slip
+Cast Down
+Deadly Dispute
+Doom Blade
+Eviscerator's Insight
+Go for the Throat
+Wither and Bloom
+Suffocating Fumes
+Unseal the Necropolis
+Unearth
+Bogslither's Embrace
+Feed the Swarm
+Night's Whisper
+Blood Fountain
+Grim Bauble
+Tithing Blade
+Dead Weight
+Omen of the Dead
+Troll of Khazad-dûm
+Clockwork Percussionist
+Frenzied Goblin
+Kobold Warcaller
+Monastery Swiftspear
+Reckless Ringleader
+Voldaren Epicure
+Warship Scout
+Aether Chaser
+Barbed Batterfist
+Genasi Rabble-Rouser
+Goblin Bushwhacker
+Hobgoblin Captain
+Kessig Flamebreather
+Mayhem Patrol
+Rally at the Hornburg
+Rimrock Knight
+Scrapwork Mutt
+Shock Brigade
+Thermo-Alchemist
+Bogardan Dragonheart
+Brambleback Brute
+Goblin Heelcutter
+Guttersnipe
+Hordeling Outburst
+Molten Gatekeeper
+Ardent Elementalist
+Scholar of Combustion
+Seize the Storm
+Thunderhead Gunner
+Fireblast
+Mine Collapse
+Burst Lightning
+Galvanic Discharge
+Thrum of the Vestige
+Torch the Tower
+Turn Inside Out
+Improvised Club
+Lightning Strike
+Breath Weapon
+Brimstone Volley
+Fiery Cannonade
+Gnawing Crescendo
+Goblin Surprise
+Sarkhan's Scorn
+Chain Lightning
+Flame Slash
+Fanged Flames
+Incendiary Flow
+Reckless Impulse
+Roil Eruption
+Wrenn's Resolve
+Makeshift Munitions
+Raid Bombardment
+Oliphaunt
+Avacyn's Pilgrim
+Elvish Mystic
+Llanowar Elves
+Ainok Wayfarer
+Ambush Viper
+Basking Broodscale
+Blanchwood Prowler
+Flesh Burrower
+Gnarlid Colony
+Lys Alana Informant
+Mother Bear
+Nightshade Dryad
+Voracious Varmint
+Champion of Dusan
+Contagious Vorrac
+Eccentric Farmer
+Eldrazi Repurposer
+Evolution Witness
+Jewel Thief
+Llanowar Visionary
+Patient Naturalist
+Stickytongue Sentinel
+Veteran Charger
+Bannerhide Krushok
+Gnarlback Rhino
+Hooting Mandrills
+Primordial Pachyderm
+Sarulf's Packmate
+Temperamental Oozewagg
+Treetop Snarespinner
+Trumpeting Herd
+Voracious Typhon
+Nemesis of Mortals
+Nyxborn Hydra
+Owlbear
+Sagu Wildling
+Colossal Dreadmask
+Annoyed Altisaur
+Snakeskin Veil
+Tamiyo's Safekeeping
+Ram Through
+Skyshroud Ambush
+Krosan Tusker
+Pulse of Murasa
+Abundant Harvest
+Bushwhack
+Horrific Assault
+Longstalk Brawl
+Malevolent Rumble
+Monstrous Emergence
+Winding Way
+Lead the Stampede
+Audacity
+Utopia Sprawl
+Generous Ent
+Gingerbrute
+Vault Skirge
+Ornithopter of Paradise
+Perilous Myr
+Barkform Harvester
+Faceless Agent
+Bonesplitter
+Candy Trail
+Lembas
+Prophetic Prism
+Ash Barrens
+Desert
+Judge's Familiar
+Momentary Blink
+Lyev Skyknight
+Sneaky Snacker
+Possessed Skaab
+Dinrova Horror
+Cranial Ram
+Fireblade Artist
+Terminate
+Burning-Tree Emissary
+Goblin Anarchomancer
+Leyline Weaver
+Writhing Chrysalis
+Faithful Watchdog
+Selesnya Charm
+Captured by Lagacs
+Breathless Knight
+Goblin Electromancer
+Izzet Charm
+Urborg Repossession
+Conduit Goblin
+Rally the Peasants
+Snapping Voidcraw
+Idyllic Beachfront
+Lonely Arroyo
+University Campus
+Contaminated Aquifer
+Sinister Hideout
+Soured Springs
+Drossforge Bridge
+Geothermal Bog
+Ominous Asylum
+Bristling Backwoods
+Savage Mansion
+Wooded Ridgeline
+Creosote Heath
+Radiant Grove
+Suburban Sanctuary
+Forlorn Flats
+Silverquill Campus
+Sunlit Marsh
+Eroded Canyon
+Molten Tributary
+Prismari Campus
+Festering Gulch
+Haunted Mire
+Witherbloom Campus
+Abraded Bluffs
+Lorehold Campus
+Sacred Peaks
+Lush Oasis
+Quandrix Campus
+Tangled Islet
+Tranquil Landscape
+Contaminated Landscape
+Seething Landscape
+Twisted Landscape
+Sheltering Landscape
+Shattered Landscape
+Bountiful Landscape
+Deceptive Landscape
+Perilous Landscape
+Foreboding Landscape
+Thriving Bluff
+Thriving Grove
+Thriving Heath
+Thriving Isle
+Thriving Moor
+
